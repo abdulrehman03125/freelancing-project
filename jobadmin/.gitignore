@@ -44,3 +44,12 @@ pnpm-lock.yaml
 # MongoDB data (if using local database)
 data/
 dump/
+
+
+backend/node_modules
+backend/.env
+backend/uploads
+admin/node_modules
+admin/.env
+frontend/node_modules
+frontend/.env
